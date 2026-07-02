@@ -1,0 +1,7 @@
+interface:
+  display_name: "公众号配图"
+  short_description: "规划和生成公众号封面图、正文图和角色图"
+  default_prompt: "Use $wechat-illustration to plan or generate illustrations for this WeChat article."
+policy:
+  allow_implicit_invocation: true
+
